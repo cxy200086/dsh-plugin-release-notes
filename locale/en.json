@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Release notes tooltip",
+    "description": "Shows the latest DeepSeek Harness release notes in a popover when hovering the New version button."
+  }
+}

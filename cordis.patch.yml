@@ -1,0 +1,3 @@
+- insert:
+    - id: plugin-release-notes
+      name: 'dsh-plugin-release-notes'

@@ -1,0 +1,54 @@
+{
+  "name": "dsh-plugin-release-notes",
+  "version": "1.0.0",
+  "description": "Shows DeepSeek Harness release notes in a popover when hovering the New version button.",
+  "license": "MIT",
+  "author": "cxy200086",
+  "type": "module",
+  "homepage": "https://github.com/cxy200086/dsh-plugin-release-notes#readme",
+  "bugs": {
+    "url": "https://github.com/cxy200086/dsh-plugin-release-notes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cxy200086/dsh-plugin-release-notes.git"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "release-notes"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}
